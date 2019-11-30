@@ -1,1 +1,1 @@
-![Diagram UML](https://github.com/PiotrJTomaszewski/IO-Buildings/raw/master/wiki/diagram_uml.png)
+[[/images/diagram_uml.png|Diagram UML]]
