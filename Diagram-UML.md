@@ -1,1 +1,1 @@
-![Diagram UML]({{ site.url }}/wiki/diagram_uml.png)
+![Diagram UML](https://github.com/PiotrJTomaszewski/IO-Buildings/raw/master/wiki/diagram_uml.png)
